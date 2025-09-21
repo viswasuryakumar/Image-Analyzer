@@ -1,0 +1,14 @@
+imagePath,filename,humanDescription
+
+docs/math.png,math.png,Linear x=7 y=2
+docs/Find the sum of two matrices.png, Find the sum of two matrices.png,[3 -2 7] [7  4 8]
+docs/handwritten_matrix_1.jpg,handwritten_matrix_1.jpg, Invalid operation
+docs/handwritten_matrix_2.jpg,handwritten_matrix_2.jpg, [70 75]   
+docs/handwritten_matrix_3.jpg,handwritten_matrix_3.jpg, Invalid operation
+docs/handwritten_matrix_4.jpg,handwritten_matrix_4.jpg, Could'nt do product for addition symbol 
+doc/matrix product.png,matrix product.png, [1 2] [3 4]
+docs/matrix addition.png,matrix addition.png, [8 8 5] [8 8 8] [ 6 9 7]         
+docs/1.png,1.png, [1 2] [3 4]
+docs/p&c1.png,p&c1.png, 252  
+docs/p&c2.png,p&c2.png, a      
+docs/p&c3.png,p&c3.png, 1225    
